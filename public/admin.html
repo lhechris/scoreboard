@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Admin Scoreboard</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <h1>Contrôle du Score</h1>
+  <div class="controls">
+    <input id="team1-name-input" placeholder="Nom équipe A" />
+    <div id="team1-score">0</div>
+    <button onclick="changeScore('team1', 1)">+1</button>
+    <button onclick="changeScore('team1', -1)">-1</button>
+    <button onclick="changeScore('team1', 2)">+2</button>
+    <button onclick="changeScore('team1', -2)">-2</button>
+    <button onclick="changeScore('team1', 3)">+3</button>
+    <button onclick="changeScore('team1', -3)">-3</button>
+
+    <input id="team2-name-input" placeholder="Nom équipe B" />
+    <div id="team2-score">0</div>
+    <button onclick="changeScore('team2', 1)">+1</button>
+    <button onclick="changeScore('team2', -1)">-1</button>
+    <button onclick="changeScore('team2', 2)">+2</button>
+    <button onclick="changeScore('team2', -2)">-2</button>
+    <button onclick="changeScore('team2', 3)">+3</button>
+    <button onclick="changeScore('team2', -3)">-3</button>
+
+    <button onclick="resetScores()">Réinitialiser</button>
+    <button onclick="updateNames()">Update</button>
+</div>
+<h1>Chronomètre</h1>
+<div class="controls">
+  <div id="timer-display">10:00</div>
+  <button onclick="startTimer()">Démarrer</button>
+  <button onclick="pauseTimer()">Pause</button>
+  <button onclick="resetTimer()">Réinitialiser</button>
+</div>
+
+<h1>Période</h1>
+<div class="controls">
+  <div id="period">1</div>
+  <button onclick="newPeriod()">Nouvelle période</button>
+  <button onclick="resetPeriod()">Réinitialiser</button>
+</div>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
